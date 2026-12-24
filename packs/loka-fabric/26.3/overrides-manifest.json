@@ -3,6 +3,10 @@
     "source": "shared/overrides/config/bobby.conf",
     "sha512": "f8c39096ff593da62153eccc8b09fcd452dcf6fefada99e520735879aec1eb4fad8576984eefd1d32b3a9eaf3e589d2638c984c290b3158ad954176cbb841e0f"
   },
+  "overrides/config/craftpresence.json": {
+    "source": "packs/loka-fabric/26.3/overrides/config/craftpresence.json",
+    "sha512": "bbc8ad56cac73fcb2a540088be48ee96fb90d2008e9627818221e6ca6f119c84a36f356a5a315aa1075944366830c5149725cd25ee8f6a167cdbb1463a31e6dd"
+  },
   "overrides/config/drippyloadingscreen/options.txt": {
     "source": "packs/loka-fabric/26.3/overrides/config/drippyloadingscreen/options.txt",
     "sha512": "8c9648593639bfd4fbf35bd3b3c975be227fdc8abf0dc5c32b4a8deed711a034f44a0bbc7b81f9808d93514525cf9c9069186e9eb077bfe6300eb141338bf470"
@@ -19,6 +23,10 @@
     "source": "shared/overrides/config/fancymenu/assets/button-normal.png",
     "sha512": "af7f335c58195617c7436ba0e5cbf0d08f9b43c6832e30032e9156d2549a634546db522d297df9c3b887f66f40dfea75a9348995b0832fa55ee2010ce6a76611"
   },
+  "overrides/config/fancymenu/assets/loading-colosseum.png": {
+    "source": "shared/overrides/config/fancymenu/assets/loading-colosseum.png",
+    "sha512": "57d31f42667c6d833e1fd60fccf6361ec61297ec91b2707254d88567cfa98ec189e08d666293eb22b63914e24f91b2629505745904dc47dfb590e7a26530895b"
+  },
   "overrides/config/fancymenu/assets/loka_logo_full.png": {
     "source": "shared/overrides/config/fancymenu/assets/loka_logo_full.png",
     "sha512": "131003276bd26d74d175b85fa3f2023572c4aed740e4853e79bfcc69eb88fa5e2a9ffaff14b67777a375882d3b76de5998bae5cbc74181d712913074a29bd5c7"
@@ -26,6 +34,10 @@
   "overrides/config/fancymenu/assets/loka_logo_watermark.png": {
     "source": "shared/overrides/config/fancymenu/assets/loka_logo_watermark.png",
     "sha512": "034266534fc9ce66af8ef1d6ebb0043506b90726036db37e5a0206c7fd847fdfa18dea58645a648935cf4355d804a65289844b0748dc62954ee91d51e99b0896"
+  },
+  "overrides/config/fancymenu/assets/menu-slate.png": {
+    "source": "shared/overrides/config/fancymenu/assets/menu-slate.png",
+    "sha512": "b5a4597fe291d2a057be2a68a46bba76ebd19c4042bc8bbcef27d86f12b43085ea2cbfcf5bc7bf4a26cdea9d5c8873977d9d02cb4cdab928d383ca82db948a72"
   },
   "overrides/config/fancymenu/assets/menubackground.mp4": {
     "external": "blobs/8cf053f997eee83e9313e84fc06673b9be7e0e9006c7df965c16f971c2b89fd5e7d51fa81e92766414be9631b4bcc596e8e201ce98d88e520734ac0987e60798/menubackground.mp4",
@@ -43,6 +55,14 @@
     "source": "shared/overrides/config/fancymenu/customization/join_multiplayer_screen_layout.txt",
     "sha512": "a550289630a6713215251c7eba8836155176bb18959d049ba6f43293aca940aa17493b1037f77e849ea5cb5a367ed97edfb53317e2a7128af4c81757e0e0469f"
   },
+  "overrides/config/fancymenu/customization/loka_pre_world_video.txt": {
+    "source": "shared/overrides/config/fancymenu/customization/loka_pre_world_video.txt",
+    "sha512": "99a5c3d3261c76fe5bb4d04bf17e149e653a3115b0df27e541cf17c233e52fa583d002f6e53bb809e89721f92c0d0d8bc35e6011513831816f21fa4cb5630244"
+  },
+  "overrides/config/fancymenu/customization/loka_singleplayer_background.txt": {
+    "source": "shared/overrides/config/fancymenu/customization/loka_singleplayer_background.txt",
+    "sha512": "9b112a8f9c77160064be4fdabaedbb3eaf857cb19290e1d8641ea5f405929789f9cffc07c662752781db3373deca857d52f65629ec8ad6323b9ef59d0ed43d07"
+  },
   "overrides/config/fancymenu/customization/loka_title_screen.txt": {
     "source": "shared/overrides/config/fancymenu/customization/loka_title_screen.txt",
     "sha512": "a20e3b4b0fe5ba7d659d64e6b521f29f15031e6bbdb452ddda7a056184cd1785f5745f9e4a9620baa48667429758d1e0898cd13c13b65a99c63c8168219e68e3"
@@ -59,6 +79,10 @@
     "source": "shared/overrides/config/litematica.json",
     "sha512": "1807199186a5581d4ba5737755875145dbf8ff8acfc19178c454e2cbb081a1473f1862eae33795d0b4eb2351daab95428f509086205e00d5c3a180676d81556a"
   },
+  "overrides/config/loka-presence.json": {
+    "source": "shared/overrides/config/loka-presence.json",
+    "sha512": "edc2229c926efb13231e8fd9bce431c6cb0c5634f068ec7534d1037b05754d89670fd73985c4585ca27f4fe9e863f899b63a5a10e195e8888636ef13b9e3fc60"
+  },
   "overrides/config/malilib.json": {
     "source": "shared/overrides/config/malilib.json",
     "sha512": "28f547593a7850cfcfbfb1b44bb4059a8824a90e3e46d21bd12bd025af7e0440904c1c15e7cee361ed50387d5fd35d67d6bc90909e058080deb9cc9a02ec1ee8"
@@ -73,7 +97,7 @@
   },
   "overrides/config/packbranding/config.json": {
     "source": "packs/loka-fabric/26.3/overrides/config/packbranding/config.json",
-    "sha512": "ff504470b1344743dd4bc10f04c00fadd58a2edb3c651e8d33ef61b478f15d1a8f20ac303c77603068a811870b5c350ba24f82bcd3e65b8d5c7a2bc06277dca6"
+    "sha512": "6b0de7866dfbed0bcde272b49f2f71dc86a0470782cc6f66e427b23360aad14d648b6939617ca52251af55637bee8e7cef9fbd710a6f1d95493a86538d4c7d4c"
   },
   "overrides/config/packbranding/icon.png": {
     "source": "packs/loka-fabric/26.3/overrides/config/packbranding/icon.png",
@@ -91,6 +115,10 @@
     "source": "shared/overrides/config/voxy-config.json",
     "sha512": "8cbb49e8785083cfc10a8e007a7d64990774780767ead86466201a26678189d41b0605a50db3eeb444ad9a6455763b669eca640a2d56a2ed0a961e1f87d530d4"
   },
+  "overrides/mods/loka-ui-1.0.4.jar": {
+    "source": "shared/overrides/mods/loka-ui-1.0.4.jar",
+    "sha512": "0db7694eb0e065da0b3f53f9ba394530c386c4260777dce2f834933419fbd98729f6d24637c631b564833d854154ca6a72ded8e9a6df8cee814eaa6706d9d7f6"
+  },
   "overrides/mods/loka-waypoints-1.0.6.jar": {
     "external": "blobs/a0db784c1d2c0624df3bc050cc8d830f2eb90676b6673bb0e63128ffd1f84adf48327acea259ed0b6581f327c74b9df742e1bff5c780df5ddd31d39c210fac51/loka-waypoints-1.0.6.jar",
     "sha512": "a0db784c1d2c0624df3bc050cc8d830f2eb90676b6673bb0e63128ffd1f84adf48327acea259ed0b6581f327c74b9df742e1bff5c780df5ddd31d39c210fac51"
@@ -106,33 +134,5 @@
   "overrides/servers.dat": {
     "source": "shared/overrides/servers.dat",
     "sha512": "5676710e86557d1cb5be331460f21ae70ce1c8ed2b94a2238b7dc95164b2e034c4970101c7bcfa4c7fb4a751f6fda52f461e02212a721932bf4dc24841b69c24"
-  },
-  "overrides/config/fancymenu/customization/loka_singleplayer_background.txt": {
-    "source": "shared/overrides/config/fancymenu/customization/loka_singleplayer_background.txt",
-    "sha512": "9b112a8f9c77160064be4fdabaedbb3eaf857cb19290e1d8641ea5f405929789f9cffc07c662752781db3373deca857d52f65629ec8ad6323b9ef59d0ed43d07"
-  },
-  "overrides/config/loka-presence.json": {
-    "source": "shared/overrides/config/loka-presence.json",
-    "sha512": "edc2229c926efb13231e8fd9bce431c6cb0c5634f068ec7534d1037b05754d89670fd73985c4585ca27f4fe9e863f899b63a5a10e195e8888636ef13b9e3fc60"
-  },
-  "overrides/config/craftpresence.json": {
-    "source": "packs/loka-fabric/26.3/overrides/config/craftpresence.json",
-    "sha512": "bbc8ad56cac73fcb2a540088be48ee96fb90d2008e9627818221e6ca6f119c84a36f356a5a315aa1075944366830c5149725cd25ee8f6a167cdbb1463a31e6dd"
-  },
-  "overrides/mods/loka-ui-1.0.3.jar": {
-    "source": "shared/overrides/mods/loka-ui-1.0.3.jar",
-    "sha512": "50a4111843de4c65809d01231fd28bc27fef8e86cad7ce306dd162003e15c281dbb39d3293c3e03623f7a67a1bfc73407f38232b4292a361f96caf047d46a070"
-  },
-  "overrides/config/fancymenu/assets/loading-colosseum.png": {
-    "source": "shared/overrides/config/fancymenu/assets/loading-colosseum.png",
-    "sha512": "57d31f42667c6d833e1fd60fccf6361ec61297ec91b2707254d88567cfa98ec189e08d666293eb22b63914e24f91b2629505745904dc47dfb590e7a26530895b"
-  },
-  "overrides/config/fancymenu/assets/menu-slate.png": {
-    "source": "shared/overrides/config/fancymenu/assets/menu-slate.png",
-    "sha512": "b5a4597fe291d2a057be2a68a46bba76ebd19c4042bc8bbcef27d86f12b43085ea2cbfcf5bc7bf4a26cdea9d5c8873977d9d02cb4cdab928d383ca82db948a72"
-  },
-  "overrides/config/fancymenu/customization/loka_pre_world_video.txt": {
-    "source": "shared/overrides/config/fancymenu/customization/loka_pre_world_video.txt",
-    "sha512": "99a5c3d3261c76fe5bb4d04bf17e149e653a3115b0df27e541cf17c233e52fa583d002f6e53bb809e89721f92c0d0d8bc35e6011513831816f21fa4cb5630244"
   }
 }

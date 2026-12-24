@@ -1,3 +1,10 @@
+# Loka Fabric / Loka Fabric+ 26.3 — 2.0.4
+
+- Show the Conquest scoreboard design on every Loka sidebar, with the Loka logo, slate background and gold accents.
+- Preserve server-provided labels, scores and formatting. The sidebar scales to fit the screen.
+
+---
+
 # Loka Fabric / Loka Fabric+ 26.3 — 2.0.3
 
 - Use the Colosseum artwork for loading and progress, keeping the independent LokaMC watermark in the lower-left corner and the standard gold Loka wordmark on the loading overlay.

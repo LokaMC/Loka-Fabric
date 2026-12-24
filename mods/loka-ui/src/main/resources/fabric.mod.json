@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "loka_ui",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "name": "Loka UI",
-  "description": "Custom menus and loading screens for Loka Fabric, plus Discord presence with public town and alliance affiliation, Loka artwork, and session time.",
+  "description": "Custom Loka scoreboards, menus and loading screens for Loka Fabric, plus Discord presence with public town and alliance affiliation, Loka artwork, and session time.",
   "icon": "assets/loka_ui/icon.png",
   "authors": ["LokaMC"],
   "license": "MIT",
